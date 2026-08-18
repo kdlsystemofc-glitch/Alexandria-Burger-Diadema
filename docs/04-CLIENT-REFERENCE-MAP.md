@@ -1,0 +1,32 @@
+# 04 — CLIENT ↔ REFERENCE STRUCTURAL MAPPING
+**Document Version:** 1.0  
+**Phase:** KDL V2 — Phase 02: Deep Reference Reverse Engineering  
+**Status:** Locked for Human Review  
+
+---
+
+## 1. Scene-by-Scene Functional Mapping Matrix
+
+| Reference Element | Reference Function | Alexandria Client Content | Client Asset | Adaptation Strategy |
+| :--- | :--- | :--- | :--- | :--- |
+| **Top Global Header** | Brand identification, main navigation anchor, audio toggle | Alexandria Burger Diadema Logo + Nav: "Como Funciona", "Cardápio Rodízio", "Ambiente & Kids", "Localização" + CTA "Reservar Mesa" | Vector Logo reconstructed from `imgi_2` + `imgi_15` | Minimalist fixed dark header with flame orange hover highlights, table reservation direct action |
+| **Hero Starburst Badge** | Eye-catching pop-art sticker highlighting signature novelty | *"1º RODÍZIO DE SMASH BURGER DO BRASIL!"* | Vector sticker inspired by official bio text | Jagged 12-point starburst sticker in high-contrast black/white/orange with slight rotation angle |
+| **Hero Stage Visual** | Interactive 3D platter with featured burger combo in colored oval base | Alexandria Signature Rodízio Platter: Brioche Smash Burger, Crispy Chicken Wing, French Fries basket, Signature Sauce ramekin | `imgi_10`, `imgi_14`, `imgi_57` (2K resolution cutout) | Floating angled presentation platter with dynamic shadow and elliptical brand color backdrop |
+| **Hero Monumental Headline** | High-impact, multi-line bold typographic hook | **"SEM LIMITES PARA O SEU APETITE"** / **"RODÍZIO COMPLETO POR R$ 79,99"** | Verified client copy from `@alexandriaburgerdiadema` | Monumental heavy grotesque display type, stacked multi-line format with tight tracking |
+| **Hero Dual Sub-Columns** | Asymmetrical descriptive supporting paragraphs | **Col 1:** *"Mini smash burgers artesanais ilimitados com os melhores blends e queijo derretido."*<br>**Col 2:** *"Acompanha lanches doces exclusivos, porções crocantes e ambiente completo com videogame e kids."* | Verified menu & amenity facts (`docs/00-CLIENT-TRUTH.md`) | Dual clean columns with subtle vertical separator or generous gap below main headline |
+| **Hero Combo Slider / Progress Bar** | Interactive controls switching between featured menu combos | Slider switching between featured Rodízio Combos: (1) *Classic & New York*, (2) *El Patrón & Doritos*, (3) *Romeu e Julieta & Doces*, (4) *Triplo Burger & Wings* | `imgi_10`, `imgi_14`, `imgi_36`, `imgi_45`, `imgi_57` | Custom pill control with left/right arrows, interactive dot/bar progress indicator, and smooth crossfade transitions |
+| **Floating Star Sparkles** | Ambient cosmic/magical micro-decorations (`✦`) | Warm golden and flame sparkle stars drifting across background layers | Procedural SVG sparkles with subtle floating CSS/GSAP keyframes | Depth layer with parallax floating behavior that reacts subtly to mouse cursor movement |
+| **Scroll Background Transition** | Smooth color ramp shifting from amber to flame to deep crimson | Background shifts smoothly from **Warm Brioche Gold (`#E69535`)** to **Alexandria Flame Orange (`#FF5500`)** to **Deep Charcoal Gastropub (`#141416`)** | Alexandria Brand Evidence (`docs/02-BRAND-EVIDENCE.md`) | CSS `scroll-timeline` or GSAP ScrollTrigger background color interpolation linked to scroll position |
+| **Pinned Process Bar (`HOW IT WORKS`)** | Sticky step tracker with interactive expanding pills `[1][2][3][4]` | **"COMO FUNCIONA O RODÍZIO"**<br>`[1 Escolha à Vontade]`<br>`[2 Saboreie os Salgados]`<br>`[3 Descubra os Doces]`<br>`[4 Curta o Espaço Kids]` | Verified rodízio workflow & customer reviews | Sticky pill bar with numbered capsules; active capsule smoothly expands text label during scroll scrub |
+| **Dynamic Box / Platter Assembly Choreography** | Visual elements drift through space and pack into a delivery meal carton on scroll | **The Rodízio Feast Assembly:** Savory burgers (`imgi_10`, `imgi_14`), loaded fries (`imgi_40`), chicken wings (`imgi_57`), and dessert burger (`imgi_36`) drift inward and land neatly onto the signature Alexandria serving board | `imgi_10`, `imgi_14`, `imgi_36`, `imgi_40`, `imgi_57` | Scroll-driven multi-layer parallax where high-res product cutouts tumble smoothly into position over the custom branded liner paper |
+| **Process Climax Punchline** | Bold centered typography concluding the interactive sequence | **"COMA QUANTOS AGUENTAR OU DIVIDA COM A GALERA"**<br>*"Aqui o sabor não tem limites 🍔"* | Verified client tone & "Domingo dos Amigos" theme | Huge centered all-caps bold typography with glowing drop shadow and subtle entrance reveal |
+| **Location Radar Spheres** | Dual astronomical coordinate spheres with target crosshairs | **Dual Urban Radar Spheres:**<br>1. *Centro de Diadema Radar (Rua Graciosa, 279)*<br>2. *Grande ABC & São Paulo Metropolitan Grid* with interactive Google Maps route link | Real geographic coordinates `Lat -23.6865, Long -46.6234` | Retro-futurist illuminated coordinate dials with rotating grid rings, pulsing target pin at Rua Graciosa 279, and one-click "Abrir no Google Maps" |
+| **Footer & Social Verification** | Mascot emblem, humorous disclaimer, and copyright | Alexandria Burger Glyph + *"ONDE TEM ALEXANDRIA, TEM QUALIDADE E PADRÃO"* + WhatsApp `(11) 95301-9588` + Instagram `@alexandriaburgerdiadema` | `imgi_2`, `imgi_26` | Deep charcoal footer with centered glowing logo glyph, verified contact links, and copyright notice |
+
+---
+
+## 2. Adaptation Rationale
+
+1. **Photographic Translation:** While the reference uses flat/3D cartoon illustrations, Alexandria Burger possesses vivid, mouth-watering commercial food photography. By extracting ultra-clean PNG cutouts of real burgers (`imgi_10`, `imgi_14`, `imgi_36`, `imgi_57`) and placing them onto the reference's geometric isometric platters, we achieve greater appetite appeal while retaining 100% of the reference's spatial composition.
+2. **Authentic Rodízio Workflow:** In the reference, the story is about packing a single takeout lunch box. For Alexandria, the story naturally translates to **assembling the ultimate unlimited Rodízio feast** (Savory Mini Burgers → Crispy Sides → Sweet Dessert Burgers → Family Atmosphere).
+3. **Location Coordinate Twist:** Replacing space constellation coordinates with precise urban Diadema / ABC radar coordinates transforms a fictional gimmick into a practical, interactive navigation tool for real customers seeking directions.

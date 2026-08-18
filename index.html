@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexandria Burger Diadema — O 1º Rodízio de Smash Burger do Brasil</title>
+  <meta name="description" content="O primeiro rodízio de Smash Burger do Brasil em Diadema. Rodízio sem limites com smash burgers artesanais, doces exclusivos, porções e espaço kids por apenas R$ 79,99.">
+  <link rel="canonical" href="https://alexandria-burger-diadema.vercel.app/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:url" content="https://alexandria-burger-diadema.vercel.app/">
+  <meta property="og:title" content="Alexandria Burger Diadema — O 1º Rodízio de Smash Burger do Brasil">
+  <meta property="og:description" content="Coma quantos aguentar! O 1º rodízio de smash burger do Brasil com mini hambúrgueres artesanais, lanches doces, porções e espaço kids em Diadema.">
+  <meta property="og:image" content="https://alexandria-burger-diadema.vercel.app/cutouts/alexandria-smash-hero.png">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Alexandria Burger Diadema">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alexandria Burger Diadema — O 1º Rodízio de Smash Burger do Brasil">
+  <meta name="twitter:description" content="Rodízio completo com mini smash burgers artesanais, lanches doces exclusivos e espaço kids em Diadema por R$ 79,99.">
+  <meta name="twitter:image" content="https://alexandria-burger-diadema.vercel.app/cutouts/alexandria-smash-hero.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+
+  <!-- Structured Data: Restaurant Schema (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FastFoodRestaurant",
+    "name": "Alexandria Burger Diadema",
+    "image": "https://alexandria-burger-diadema.vercel.app/cutouts/alexandria-smash-hero.png",
+    "telephone": "+5511953019588",
+    "priceRange": "R$ 79,99 - R$ 100,00",
+    "servesCuisine": "Hamburgueria, Smash Burger, Rodízio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Graciosa, 279",
+      "addressLocality": "Diadema",
+      "addressRegion": "SP",
+      "postalCode": "09910-660",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -23.6865,
+      "longitude": -46.6234
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "18:00",
+        "closes": "23:30"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "332"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts: Bebas Neue & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Ambient Sparkle Stars (✦) -->
+  <div class="ambient-stars" aria-hidden="true">
+    <span class="star star-1">✦</span>
+    <span class="star star-2">✦</span>
+    <span class="star star-3">✦</span>
+    <span class="star star-4">✦</span>
+    <span class="star star-5">✦</span>
+    <span class="star star-6">✦</span>
+    <span class="star star-7">✦</span>
+    <span class="star star-8">✦</span>
+  </div>
+
+  <!-- ======================================================= -->
+  <!-- TOP GLOBAL HEADER (Exact Reference Architecture)         -->
+  <!-- ======================================================= -->
+  <header class="the-header">
+    <div class="header-container">
+      <nav class="header-nav left-nav">
+        <a href="#como-funciona" class="nav-link">Como funciona</a>
+        <a href="#cardapio" class="nav-link">Cardápio</a>
+        <a href="#localizacao" class="nav-link">Localização</a>
+      </nav>
+
+      <a href="#" class="header-logo" aria-label="Alexandria Burger Diadema">
+        <div class="logo-text-group">
+          <span class="logo-main">ALEXANDRIA</span>
+          <span class="logo-sub">BURGER • DIADEMA</span>
+        </div>
+      </a>
+
+      <nav class="header-nav right-nav">
+        <a href="https://wa.me/5511953019588?text=Ol%C3%A1,%20gostaria%20de%20fazer%20uma%20reserva%20na%20Alexandria%20Burger!" target="_blank" rel="noopener" class="nav-link nav-highlight">Contato</a>
+        <button type="button" class="sound-toggle" id="soundToggle" aria-label="Alternar Efeitos Sonoros">
+          <span class="sound-label">Sound <span class="sound-state">on</span></span>
+          <span class="sound-icon">🔊</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    
+    <!-- ======================================================= -->
+    <!-- SCENE 1: HERO SECTION (Approved Single Burger Stage)    -->
+    <!-- ======================================================= -->
+    <section class="section-hero" id="hero">
+      <div class="hero-container">
+
+        <!-- LEFT STAGE: Dimensional Red Oval + Pop-Art Burger + Starburst -->
+        <div class="hero-stage" id="heroStage">
+          
+          <!-- Pop-Art Starburst Sticker Badge (Top Left) -->
+          <div class="starburst-badge">
+            <svg class="starburst-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M80 0L97 26L128 17L127 49L156 61L137 87L154 113L123 121L119 152L89 140L71 160L54 139L23 147L22 116L0 98L16 75L2 46L33 43L37 12L66 23L80 0Z" fill="#FFFFFF" stroke="#121212" stroke-width="4" stroke-linejoin="round"/>
+            </svg>
+            <div class="starburst-content">
+              <span class="starburst-jp">1º DO BRASIL</span>
+              <strong class="starburst-title">RODÍZIO SMASH</strong>
+              <span class="starburst-sub">R$ 79,99</span>
+            </div>
+          </div>
+
+          <!-- Background Dimensional Oval (Graphic Canvas Anchor) -->
+          <div class="stage-oval-wrapper">
+            <div class="stage-oval" id="stageOval"></div>
+          </div>
+
+          <!-- Single Integrated Pop-Art Burger (Cel-Shaded Hero Asset) -->
+          <div class="stage-single-burger" id="stageBurger">
+            <img src="cutouts/alexandria-smash-hero.png" alt="Smash Burger Artesanal Alexandria Diadema" class="hero-burger-img" id="heroBurgerImg">
+            <div class="burger-scene-shadow"></div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT STAGE: Monumental 4-Line Typography + Dual Sub-Columns + Exact Slider Pill -->
+        <div class="hero-editorial">
+          
+          <!-- Monumental 4-Line Headline -->
+          <div class="headline-wrapper">
+            <h1 class="hero-headline" id="heroHeadline">
+              <span class="line line-1">MAIOR</span>
+              <span class="line line-2">QUE A SUA FOME.</span>
+              <span class="line line-3">O PRIMEIRO</span>
+              <span class="line line-4">DO BRASIL</span>
+            </h1>
+          </div>
+
+          <!-- Dual Asymmetrical Descriptive Columns -->
+          <div class="hero-columns">
+            <div class="column col-left">
+              <p id="colLeftText">Mini smash burgers artesanais à vontade com blend especial e queijo derretido.</p>
+            </div>
+            <div class="column col-right">
+              <p id="colRightText">Rodízio completo com lanches doces exclusivos, porções e espaço kids em Diadema.</p>
+            </div>
+          </div>
+
+          <!-- Interactive Slider Pill Control -->
+          <div class="hero-controls">
+            <div class="slider-pill">
+              <button type="button" class="slider-btn prev-btn" id="prevSlideBtn" aria-label="Combo Anterior">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 19l-7-7 7-7"/></svg>
+              </button>
+
+              <div class="slider-track" id="sliderTrack" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="3">
+                <div class="slider-dot dot-1 active" data-index="0"></div>
+                <div class="slider-track-line">
+                  <div class="slider-pill-handle" id="sliderHandle"></div>
+                </div>
+                <div class="slider-dot dot-3" data-index="2"></div>
+              </div>
+
+              <button type="button" class="slider-btn next-btn" id="nextSlideBtn" aria-label="Próximo Combo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SCENE 2: "COMO FUNCIONA O RODÍZIO" (Pinned Step Flow)   -->
+    <!-- ======================================================= -->
+    <section class="section-process" id="como-funciona">
+      <div class="process-container">
+        
+        <div class="section-header-badge">
+          <span class="badge-pill">PASSO A PASSO • EXPERIÊNCIA COMPLETA</span>
+        </div>
+
+        <h2 class="section-title">COMO FUNCIONA O RODÍZIO</h2>
+        <p class="section-lead">Uma experiência gastronômica sem travas: peça à vontade, experimente todas as receitas e aproveite com a família inteira.</p>
+
+        <!-- Pinned Step Tracker Pills [01][02][03][04] -->
+        <div class="step-tracker-bar" id="stepTrackerBar">
+          <button type="button" class="step-pill active" data-step="0">
+            <span class="step-num">01</span>
+            <span class="step-label">ESCOLHA À VONTADE</span>
+          </button>
+          <button type="button" class="step-pill" data-step="1">
+            <span class="step-num">02</span>
+            <span class="step-label">SMASH SALGADOS</span>
+          </button>
+          <button type="button" class="step-pill" data-step="2">
+            <span class="step-num">03</span>
+            <span class="step-label">LANCHES DOCES</span>
+          </button>
+          <button type="button" class="step-pill" data-step="3">
+            <span class="step-num">04</span>
+            <span class="step-label">ESPAÇO KIDS & GAMES</span>
+          </button>
+        </div>
+
+        <!-- Step Interactive Details Grid -->
+        <div class="step-cards-grid">
+          
+          <div class="step-card active" id="stepCard0">
+            <div class="card-num-watermark">01</div>
+            <div class="card-inner">
+              <span class="card-tag">CHEGADA & PEDIDO</span>
+              <h3 class="card-title">MESA SERVIDA SEM LIMITES</h3>
+              <p class="card-desc">Sente-se confortavelmente em nosso salão moderno. Nosso rodízio funciona com rodadas contínuas servidas quentinhas na sua mesa.</p>
+              <div class="card-highlight-price">R$ 79,99 <small>/ pessoa</small></div>
+            </div>
+          </div>
+
+          <div class="step-card" id="stepCard1">
+            <div class="card-num-watermark">02</div>
+            <div class="card-inner">
+              <span class="card-tag">CARDÁPIO SALGADO</span>
+              <h3 class="card-title">+10 SABORES DE SMASH</h3>
+              <p class="card-desc">Do clássico smash com cheddar e bacon até o El Patrón com guacamole fresca e nachos. Acompanha batatas fritas e coxinhas da asa crocantes.</p>
+              <div class="card-thumb-round">
+                <img src="cutouts/burger-newyork-masked.png" alt="Smash New York" class="step-thumb-img">
+              </div>
+            </div>
+          </div>
+
+          <div class="step-card" id="stepCard2">
+            <div class="card-num-watermark">03</div>
+            <div class="card-inner">
+              <span class="card-tag">SOBREMESAS GOURMET</span>
+              <h3 class="card-title">RODÍZIO DE LANCHES DOCES</h3>
+              <p class="card-desc">Exclusividade Alexandria: hambúrgueres doces em pão brioche selado com Nutella, Morango fresco e o famoso Romeu & Julieta.</p>
+              <div class="card-thumb-round">
+                <img src="cutouts/burger-doce-masked.png" alt="Burger Doce Romeu e Julieta" class="step-thumb-img">
+              </div>
+            </div>
+          </div>
+
+          <div class="step-card" id="stepCard3">
+            <div class="card-num-watermark">04</div>
+            <div class="card-inner">
+              <span class="card-tag">ÁREA DA FAMÍLIA</span>
+              <h3 class="card-title">VIDEOGAMES & BRINQUEDÃO</h3>
+              <p class="card-desc">As crianças se divertem em nosso espaço kids com videogame e recreação segura, enquanto você aproveita o rodízio com tranquilidade.</p>
+              <div class="card-thumb-round">
+                <img src="cutouts/kids-space-round.png" alt="Espaço Kids Alexandria" class="step-thumb-img">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SCENE 3: "MONTE SEU BANQUETE" (Menu Variety Showcase)   -->
+    <!-- ======================================================= -->
+    <section class="section-showcase" id="cardapio">
+      <div class="showcase-container">
+        
+        <div class="showcase-header">
+          <span class="badge-pill-flame">CARDÁPIO COMPLETO DO RODÍZIO</span>
+          <h2 class="section-title">O BANQUETE INCLUSO NA SUA MESA</h2>
+          <p class="section-lead">Tudo preparado na hora na chapa quente, com ingredientes selecionados e blend artesanal.</p>
+        </div>
+
+        <div class="showcase-stage-grid">
+          
+          <!-- Item 1: Smash New York -->
+          <div class="showcase-card">
+            <div class="showcase-img-wrap">
+              <img src="cutouts/burger-newyork-masked.png" alt="Smash Burger New York" class="showcase-img">
+            </div>
+            <div class="showcase-info">
+              <span class="item-badge">SALGADO</span>
+              <h4 class="item-name">SMASH NEW YORK</h4>
+              <p class="item-desc">Blend artesanal smash, queijo cheddar derretido, tiras de bacon crocante e molho especial no pão brioche selado.</p>
+            </div>
+          </div>
+
+          <!-- Item 2: Loaded Fries Basket -->
+          <div class="showcase-card">
+            <div class="showcase-img-wrap">
+              <img src="cutouts/fries-basket-masked.png" alt="Batatas Fritas Crocantes" class="showcase-img">
+            </div>
+            <div class="showcase-info">
+              <span class="item-badge">PORÇÃO</span>
+              <h4 class="item-name">FRITAS NA CESTA</h4>
+              <p class="item-desc">Batatas fritas douradas e sequinhas servidas na cesta de fritadeira com sal especial e molhos da casa à vontade.</p>
+            </div>
+          </div>
+
+          <!-- Item 3: Crispy Wings -->
+          <div class="showcase-card">
+            <div class="showcase-img-wrap">
+              <img src="cutouts/wings-round.png" alt="Coxinhas da Asa Crocantes" class="showcase-img">
+            </div>
+            <div class="showcase-info">
+              <span class="item-badge">PORÇÃO</span>
+              <h4 class="item-name">COXINHAS DA ASA</h4>
+              <p class="item-desc">Coxinhas de frango empanadas com tempero exclusivo, casquinha super crocante e molho barbecue.</p>
+            </div>
+          </div>
+
+          <!-- Item 4: Romeu & Julieta Sweet Burger -->
+          <div class="showcase-card">
+            <div class="showcase-img-wrap">
+              <img src="cutouts/burger-doce-masked.png" alt="Lanche Doce Romeu e Julieta" class="showcase-img">
+            </div>
+            <div class="showcase-info">
+              <span class="item-badge item-badge-sweet">DOCE</span>
+              <h4 class="item-name">ROMEU & JULIETA</h4>
+              <p class="item-desc">Hambúrguer doce em pão brioche macio com queijo especial derretido, goiabada cremosa e toque de canela.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Sticky Rodízio Price Callout Box -->
+        <div class="rodizio-cta-banner">
+          <div class="banner-text">
+            <strong>RODÍZIO COMPLETO: R$ 79,99</strong>
+            <span>Crianças de 5 a 9 anos pagam apenas R$ 49,99 • Até 4 anos não pagam</span>
+          </div>
+          <a href="https://wa.me/5511953019588?text=Ol%C3%A1,%20gostaria%20de%20reservar%20uma%20mesa%20para%20o%20rod%C3%ADzio!" target="_blank" rel="noopener" class="banner-btn">
+            GARANTIR MESA VIA WHATSAPP ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SCENE 4: NARRATIVE CLIMAX (Monumental Statement)         -->
+    <!-- ======================================================= -->
+    <section class="section-climax">
+      <div class="climax-container">
+        
+        <div class="climax-starburst">
+          <span class="climax-badge-text">QUALIDADE & PADRÃO</span>
+        </div>
+
+        <h2 class="climax-title">
+          COMA QUANTOS AGUENTAR.<br>
+          <span class="title-highlight">AQUI O SABOR NÃO TEM LIMITES.</span>
+        </h2>
+        
+        <p class="climax-sub">O pioneiro que transformou a cultura de hambúrguer artesanal no Grande ABC. Traga os amigos e venha bater o recorde da casa.</p>
+
+        <div class="proof-points-grid">
+          <div class="proof-item">
+            <span class="proof-num">4.6 ★</span>
+            <span class="proof-label">Google Avaliações (+330 reviews)</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-num">1º</span>
+            <span class="proof-label">Rodízio de Smash do Brasil</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-num">+10</span>
+            <span class="proof-label">Sabores Salgados & Doces</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-num">100%</span>
+            <span class="proof-label">Espaço Kids com Videogame</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SCENE 5: LOCATION & RADAR (Dual Coordinate Dials)       -->
+    <!-- ======================================================= -->
+    <section class="section-location" id="localizacao">
+      <div class="location-container">
+        
+        <div class="location-header">
+          <span class="badge-pill">COORDENADAS & VISITA</span>
+          <h2 class="section-title">COMO CHEGAR NA ALEXANDRIA</h2>
+          <p class="section-lead">Localização privilegiada no Centro de Diadema, com fácil acesso e ambiente climatizado.</p>
+        </div>
+
+        <div class="radar-dials-grid">
+          
+          <!-- DIAL 1: Urban Coordinates & Maps -->
+          <div class="radar-dial-card">
+            <div class="dial-header">
+              <span class="dial-coord">LAT -23.6865° S • LONG -46.6234° W</span>
+              <span class="dial-status-dot"></span>
+            </div>
+
+            <div class="radar-visual">
+              <div class="radar-sweep-beam"></div>
+              <div class="radar-circle circle-1"></div>
+              <div class="radar-circle circle-2"></div>
+              <div class="radar-circle circle-3"></div>
+              <div class="radar-crosshair-h"></div>
+              <div class="radar-crosshair-v"></div>
+              <div class="radar-pin-pulse">
+                <span class="pin-icon">📍</span>
+              </div>
+            </div>
+
+            <div class="dial-info">
+              <h3 class="dial-title">CENTRO DE DIADEMA</h3>
+              <p class="dial-address">Rua Graciosa, 279 - Centro, Diadema - SP, 09910-660</p>
+              <p class="dial-note">Próximo à Praça da Moça e corredores de acesso do ABC.</p>
+              <a href="https://maps.google.com/?q=R.+Graciosa,+279+-+Centro,+Diadema+-+SP,+09910-660" target="_blank" rel="noopener" class="dial-action-btn">
+                ABRIR NO GOOGLE MAPS ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- DIAL 2: Hours & Reservations -->
+          <div class="radar-dial-card">
+            <div class="dial-header">
+              <span class="dial-coord">HORÁRIOS & ATENDIMENTO</span>
+              <span class="dial-status-dot green"></span>
+            </div>
+
+            <div class="radar-visual radar-visual-clock">
+              <div class="radar-sweep-beam green-beam"></div>
+              <div class="radar-circle circle-1"></div>
+              <div class="radar-circle circle-2"></div>
+              <div class="radar-crosshair-h"></div>
+              <div class="radar-crosshair-v"></div>
+              <div class="radar-pin-pulse green-pulse">
+                <span class="pin-icon">🍔</span>
+              </div>
+            </div>
+
+            <div class="dial-info">
+              <h3 class="dial-title">FUNCIONAMENTO</h3>
+              <div class="hours-schedule">
+                <div class="schedule-row">
+                  <strong>Terça a Domingo:</strong>
+                  <span>Abre às 18:00</span>
+                </div>
+                <div class="schedule-row">
+                  <strong>Formato:</strong>
+                  <span>Refeição no local</span>
+                </div>
+                <div class="schedule-row">
+                  <strong>WhatsApp:</strong>
+                  <span>(11) 95301-9588</span>
+                </div>
+              </div>
+              <a href="https://wa.me/5511953019588?text=Ol%C3%A1,%20gostaria%20de%20tirar%20duvidas%20sobre%20o%20rodizio%20da%20Alexandria!" target="_blank" rel="noopener" class="dial-action-btn dial-btn-green">
+                CHAMAR NO WHATSAPP 💬
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================= -->
+  <!-- SCENE 6: MINIMALIST BRAND FOOTER                        -->
+  <!-- ======================================================= -->
+  <footer class="the-footer">
+    <div class="footer-container">
+      
+      <div class="footer-brand">
+        <span class="footer-logo">ALEXANDRIA BURGER</span>
+        <span class="footer-tagline">ONDE TEM ALEXANDRIA, TEM QUALIDADE E PADRÃO</span>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="#hero">Início</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#localizacao">Localização</a>
+        <a href="https://wa.me/5511953019588" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <p>© 2026 Alexandria Burger Diadema • R. Graciosa, 279 - Centro, Diadema - SP</p>
+        <p class="footer-disclaimer">O 1º Rodízio de Smash Burger do Brasil. Preços e disponibilidade sujeitos a alteração no local.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

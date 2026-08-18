@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alexandria-burger-diadema.vercel.app/sitemap.xml
